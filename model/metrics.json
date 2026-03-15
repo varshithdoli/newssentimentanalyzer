@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.8387,
+  "precision": 0.8437,
+  "recall": 0.8387,
+  "f1_score": 0.831,
+  "total_samples": 153,
+  "test_samples": 31,
+  "train_samples": 122
+}
